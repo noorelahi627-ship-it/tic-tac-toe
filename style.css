@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+
+     background: linear-gradient(135deg, #1d2671, #c33764);
+    font-family: 'Segoe UI', sans-serif;
+    text-align: center;
+    color: white;
+}
+h1 {
+    margin-top: 20px;
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+}
+.container{
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.game{
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5vmin
+    ;
+
+}
+.button{
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 1rem;
+    border: none;
+font-size: 7vmin;
+font-weight: bold;
+    cursor: pointer;
+
+    background: rgba(255, 255, 255, 0.1);
+    /* backdrop-filter: blur(10px); */
+
+    color: #fff;
+    transition: 0.3s;
+}
+.button:hover {
+    transform: scale(1.05);
+    background: linear-gradient(135deg, #ff9966, #ff5e62);
+}
+#Resetbtn, #newbtn {
+    padding: 12px 20px;
+    margin-top: 15px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 2rem;
+    border: none;
+    cursor: pointer;
+
+    background: linear-gradient(135deg, #36d1dc, #5b86e5);
+    color: white;
+
+    transition: 0.3s;
+}
+
+#Resetbtn:hover, #newbtn:hover {
+    transform: scale(1.1);
+    background: linear-gradient(135deg, #ff512f, #dd2476);
+}
+#msg {
+    font-size: 6vmin;
+    color: #ffdf6c;
+    margin-bottom: 10px;
+}
+.msg-container{
+    margin-top: 20px;
+
+}
+.hide{
+    display: none;
+}
+.mode-select {
+    margin-top: 15px;
+}
+
+.mode-select button {
+    padding: 10px 15px;
+    margin: 5px;
+    border: none;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+    color: white;
+    transition: 0.3s;
+}
+
+.mode-select button:hover {
+    transform: scale(1.1);
+    background: linear-gradient(135deg, #ff512f, #dd2476);
+}
